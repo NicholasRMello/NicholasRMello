@@ -1,7 +1,7 @@
 # 👨‍💻 Nicholas Mello
 **`FullStack Developer / CyberSecurity · Brazil`**
 
-Currently working with TypeScript, Node.js, and React. Focused on clean architecture, AI-driven workflows, and delivering products that actually work. Currently working on cybersecurity and software development projects behind the scenes. More coming soon.
+Currently working on cybersecurity and software development projects behind the scenes. More coming soon.
 
 ---
 
